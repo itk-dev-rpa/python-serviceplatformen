@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Added support for Python 3.13 and 3.14.
+
 ## [3.2.0] - 2026-06-16
 
 ### Added
